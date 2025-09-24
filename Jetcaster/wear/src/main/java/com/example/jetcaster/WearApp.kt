@@ -16,6 +16,8 @@
 
 package com.example.jetcaster
 
+import android.util.Log
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
@@ -160,6 +162,7 @@ fun WearApp(navController: NavHostController) {
                     )
                 }
             }
+            BackHandler(true) { Log.i("@@@", "onBack invoked!!!") }
         }
     }
 }
